@@ -134,8 +134,8 @@ LENGTH_COLUMNS = ["length", "n_words", "words", "tokens", "n_tokens", "l, word(s
 SUMMARY_ROWS = {"mean", "stddev", "std", "avg", "average", "median", "min", "max", "total", "sum",
                 "root mean square", "rms", "deviation", "nan", ""}
 # Як підписувати групи на графіках (ключ = назва папки в нижньому регістрі).
-DISPLAY_NAMES = {"human": "NL", "nt": "NL", "nl": "NL", "natural": "NL", "people": "NL", "chatgpt": "ChatGPT", "gemini": "Gemini",
-                 "deepseek": "DeepSeek", "claude": "Claude", "llm": "LLM"}
+DISPLAY_NAMES = {"human": "NL", "nt": "NL", "nl": "NL", "natural": "NL", "people": "NL", "chatgpt": "ChatGPT2", "gemini": "Gemini2",
+                 "deepseek": "DeepSeek2", "claude": "Claude", "llm": "LLM"}
 # Ознаки, які НЕ використовуються в PCA і класифікації: вони описують розмір тексту,
 # а не стиль, і "підказують" класифікатору відповідь, якщо довжини груп різні.
 MULTIVAR_EXCLUDE = {"length", "vocabulary", "n_words", "words", "tokens", "n_tokens"}

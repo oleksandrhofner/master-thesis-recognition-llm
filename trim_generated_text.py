@@ -4,7 +4,7 @@ import re
 
 # ---------------------------------------------------------------------------
 # Вхідна директорія з тематичними папками, наприклад:
-#   generated/
+#   generated_txt/
 #     History/   *.txt
 #     Science/   *.txt
 # Результат буде у сусідній директорії, де до назви кожної папки додано суфікс:
@@ -121,7 +121,7 @@ def trim_file(src: str, dst: str) -> tuple[str, int, int, int]:
 
 
 def suffixed_path(input_root: str, src_dir: str, output_root: str) -> str:
-    """generated/History/Sub -> generated2/History2/Sub2 (суфікс додається до кожної папки)."""
+    """generated_txt/History/Sub -> generated2/History2/Sub2 (суфікс додається до кожної папки)."""
     rel = os.path.relpath(src_dir, input_root)
     if rel == ".":
         return output_root

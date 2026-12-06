@@ -8,7 +8,7 @@ from ebooklib import epub
 
 # ---------------------------------------------------------------------------
 # Вхідна директорія з тематичними папками, наприклад:
-#   books/
+#   books_chapters/
 #     History/      *.epub
 #     Science/      *.epub
 #     ...
@@ -547,7 +547,7 @@ CSV_HEADER = [
 
 
 def suffixed_path(input_root: str, src_dir: str, output_root: str) -> str:
-    """books/History/Sub -> books2/History2/Sub2 (суфікс додається до кожної папки)."""
+    """books_chapters/History/Sub -> books2/History2/Sub2 (суфікс додається до кожної папки)."""
     rel = os.path.relpath(src_dir, input_root)
     if rel == ".":
         return output_root

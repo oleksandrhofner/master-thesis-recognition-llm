@@ -3,7 +3,7 @@
 select_texts.py — відбір текстів з вирівняним розміром ДО запуску програм аналізу.
 
 ВХІД (ваша структура):
-    generated_texts/
+    generated_txt2/
         Chatgpt2/   gt_Sport2/  gt_Psychology2/ ... (12 тем)
         Deepseek2/  gt_Sport2/  ...
         Gemini2/    gt_Sport2/  ...
@@ -43,8 +43,8 @@ import pandas as pd
 
 # ============================ НАЛАШТУВАННЯ ====================================
 # Шляхи можна вказати відносно папки зі скриптом або повністю, напр. r"D:\Диплом\nt_books2"
-GEN_DIR = "generated_texts"       # папка з моделями (Chatgpt2, Deepseek2, Gemini2)
-NT_DIR = "nt_books2"              # папка з природними текстами (12 тем)
+GEN_DIR = "generated_txt2"       # папка з моделями (Chatgpt2, Deepseek2, Gemini2)
+NT_DIR = "books_chapters2"              # папка з природними текстами (12 тем)
 OLD_SUFFIX = "2"                  # яку цифру в кінці назв папок замінити ...
 NEW_SUFFIX = "3"                  # ... на яку
 SIZE_RANGE_KB = (55, 80)          # діапазон розміру файлу, КБ
